@@ -14,7 +14,6 @@ Course | Description
 
 <hr>
 <h2>🗂️ Topics</h2>
-<p><em>(Add a bullet per topic/page you want linked. Example format below — replace with your real pages.)</em></p>
 <ul>
 <li><a href="https://claude.ai/chat/Topic-Page-Name">Topic Name</a> — <em>short description</em></li>
 <li><a href="https://claude.ai/chat/Topic-Page-Name">Topic Name</a> — <em>short description</em></li>
