@@ -8,7 +8,7 @@
 Course | Description
 -- | --
 [[NET‐330 — Week 01]] | [Password Recovery Labs: Catalyst 3750 Switch & Cisco 1841 Router]
-[[Lab 2‐1 Subnet Design]] | []
+[[Lab 2‐1 Subnet Design]] | [NET-330 — Lab 2-1: Subnet Design & VLAN Configuration]
 
 <hr>
 <h2>🗂️ Topics</h2>
