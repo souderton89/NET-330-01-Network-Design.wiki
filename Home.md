@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Home</h1>
-<p>Welcome to <strong>[Hamed]'s Tech Journal</strong> — a running log of coursework, labs, and projects.</p>
+<p>Welcome to <strong>Hamed's Tech Journal</strong> — a running log of coursework, labs, and projects.</p>
 <hr>
 <h2>📘 Course Journal</h2>
 
