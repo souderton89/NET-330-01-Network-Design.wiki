@@ -28,9 +28,5 @@ Course | Description
 <hr>
 <p><em>Last edited by [Your Name]</em></p></body></html><!--EndFragment-->
 </body>
-</html># Home
-
-Welcome to **[Your Name]'s Tech Journal** — a running log of coursework, labs, and projects.
-
----
+</html>
 
