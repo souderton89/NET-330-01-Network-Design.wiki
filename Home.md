@@ -15,8 +15,8 @@ Course | Description
 <hr>
 <h2>🗂️ Topics</h2>
 <ul>
-<li><a href="https://claude.ai/chat/Topic-Page-Name">Topic Name</a> — <em>short description</em></li>
-<li><a href="https://claude.ai/chat/Topic-Page-Name">Topic Name</a> — <em>short description</em></li>
+<li><a href="HERE">Topic Name</a> — <em>short description</em></li>
+<li><a href="HERE">Topic Name</a> — <em>short description</em></li>
 </ul>
 <hr>
 <h2>🕓 Recent Updates</h2>
