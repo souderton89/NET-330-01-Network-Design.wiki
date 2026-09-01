@@ -23,7 +23,7 @@ Course | Description
 <h2>🕓 Recent Updates</h2>
 <p><em>(Optional — GitHub wikis auto-track edit history, but you can manually highlight recent additions here if you want it visible on the landing page.)</em></p>
 <ul>
-<li><em>[AUG/2026]</em> — <em>[what was added]</em></li>
+<li><em>[AUG/2026]</em> — <em>Built</em></li>
 </ul>
 <hr>
 <p><em>Last edited by hamed</em></p></body></html><!--EndFragment-->
