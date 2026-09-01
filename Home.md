@@ -34,29 +34,3 @@ Welcome to **[Your Name]'s Tech Journal** — a running log of coursework, labs,
 
 ---
 
-## 📘 Course Journal
-
-| Course | Description |
-|--------|--------------|
-| SYS255-F19 | *[add a one-line description of this course]* |
-
----
-
-## 🗂️ Topics
-
-*(Add a bullet per topic/page you want linked. Example format below — replace with your real pages.)*
-
-- [[Topic Name](https://claude.ai/chat/Topic-Page-Name)](Topic-Page-Name) — *short description*
-- [[Topic Name](https://claude.ai/chat/Topic-Page-Name)](Topic-Page-Name) — *short description*
-
----
-
-## 🕓 Recent Updates
-
-*(Optional — GitHub wikis auto-track edit history, but you can manually highlight recent additions here if you want it visible on the landing page.)*
-
-- *[Month/Year]* — *[what was added]*
-
----
-
-*Last edited by [Your Name]*
