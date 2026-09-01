@@ -26,7 +26,7 @@ Course | Description
 <li><em>[AUG/2026]</em> — <em>Built</em></li>
 </ul>
 <hr>
-<p><em>Last edited by hamed</em></p></body></html><!--EndFragment-->
+<p><em>Last edited by Hamed</em></p></body></html><!--EndFragment-->
 </body>
 </html>
 
