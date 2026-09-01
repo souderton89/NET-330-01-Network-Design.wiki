@@ -7,7 +7,7 @@
 
 Course | Description
 -- | --
-SYS255-F19 | [add a one-line description of this course]
+NET‐330 — Week 01 | [add a one-line description of this course]
 
 
 <hr>
