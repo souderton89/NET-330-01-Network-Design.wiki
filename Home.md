@@ -15,7 +15,7 @@ Course | Description
 <hr>
 <h2>🗂️ Topics</h2>
 <ul>
-<li><a href="HERE">https://github.com/souderton89/NET-330-01-Network-Design/wiki/Week-3</a> — <em>short description</em></li>
+<li><a href="HERE">[[Week 3]]</a> — <em>short description</em></li>
 <li><a href="HERE">Topic Name</a> — <em>short description</em></li>
 </ul>
 <hr>
