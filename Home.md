@@ -10,6 +10,7 @@ Course | Description
 [[NET‐330 — Week 01]] | [Password Recovery Labs: Catalyst 3750 Switch & Cisco 1841 Router]
 [[Lab 2‐1 Subnet Design]] | [NET-330 — Lab 2-1: Subnet Design & VLAN Configuration]
 [[Router Configuration Guide (Serial Connection)]] | [Router Configuration Guide (Serial Connection)]
+[[Lab 3‐3 DHCP Server in Packet Tracer]] | [DHCP on a core switch]
 [[Subnet Table]] | [Table]
 
 <hr>
