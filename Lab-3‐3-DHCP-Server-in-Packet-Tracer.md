@@ -76,8 +76,9 @@ interface vlan 100
 show ip interface brief
 show vlan brief
 show run | include helper-address
-show run | include ^ip routing
+show run | include ip routing
 show ip route
+show running-config                 ! fallback if PT ignores the pipe filters
 
 ! --- From config mode ---
 do show ip interface brief
