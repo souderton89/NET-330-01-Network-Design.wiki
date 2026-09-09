@@ -158,14 +158,38 @@ Click the server → **Config** tab → **Display Name**: `DHCP-01`
 
 **Services** tab → **DHCP** → set Service to **On**.
 
-### 3. Fix serverPool (VLAN 1 Management)
+### 3. Working with serverPool (VLAN 1 Management)
 
-`serverPool` is the default pool and can't be deleted. It serves VLAN 1.
+`serverPool` is the built-in default pool. Every Packet Tracer server has one, and it behaves
+differently from pools you create:
 
-- Change **Start IP Address** last octet to **100** → `10.9.14.100`
-- Set **Default Gateway** to `10.9.14.1`
-- Set the **Subnet Mask** to VLAN 1's mask
-- Click **Save** (not Add — serverPool already exists)
+- **It can't be deleted or renamed.** The Remove button won't touch it.
+- **It ships with placeholder values** — usually a 192.168.0.0 range that has nothing to do with
+  your topology. Those must be overwritten.
+- **Edits are saved with the Save button, not Add.** Clicking Add with the name `serverPool`
+  won't create a second one.
+- **It acts as the fallback pool.** A request that doesn't match any other pool gets answered
+  from here, which is a useful debugging signal: a client in VLAN 130 that comes back with a
+  10.9.14.x address means its giaddr didn't match the Lab1 pool.
+
+This lab reuses it for VLAN 1 Management, so set:
+
+| Field | Value |
+|---|---|
+| Pool Name | `serverPool` (leave it) |
+| Default Gateway | `10.9.14.1` — the VLAN 1 SVI |
+| DNS Server | `0.0.0.0` |
+| Start IP Address | `10.9.14.100` — last octet changed to 100 per the lab |
+| Subnet Mask | VLAN 1's mask from the Subnet Table |
+| Maximum Users | Enough for your management devices |
+| TFTP / WLC | `0.0.0.0` |
+
+Then click **Save**.
+
+> **Watch for a collision with the server's own address.** DHCP-01 has a static IP in this same
+> subnet. Starting the pool at `.100` is what keeps the two apart — so the server itself must
+> sit below `.100`. If DHCP-01 were at 10.9.14.100 or higher, it would eventually hand its own
+> address to a client and both would break.
 
 ### 4. Create one pool per user VLAN
 
