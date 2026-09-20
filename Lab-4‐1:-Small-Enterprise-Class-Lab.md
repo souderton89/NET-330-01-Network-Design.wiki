@@ -1,16 +1,251 @@
-<h1 dir="ltr" class="mt-3 -mb-1 text-[1.375rem] font-bold break-words" data-sourcepos="1:1-1:48;0-47" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 12px 0px -4px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-size: 1.375rem; font-weight: 600; overflow-wrap: break-word; --tw-font-weight: 600; min-width: 0px; contain-intrinsic-block-size: auto 1.5rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Lab 4-1: Small Enterprise Class Lab (NET-330)</h1><h2 dir="ltr" class="mt-3 -mb-1 text-[1.125rem] font-bold break-words" data-sourcepos="3:1-3:8;49-56" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 12px 0px -4px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-size: 1.125rem; font-weight: 600; overflow-wrap: break-word; --tw-font-weight: 600; min-width: 0px; contain-intrinsic-block-size: auto 1.5rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Goal</h2><p class="font-claude-response-body break-words whitespace-normal" dir="ltr" data-sourcepos="4:1-4:198;57-254" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; min-width: 0px; contain-intrinsic-block-size: auto 6rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360; contain: layout paint; color: rgb(240, 239, 236); font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Build three hospital networks (West, Central, East) in Packet Tracer using 3560 multilayer switches (MLS) and 2960 edge switches. Deliverable: the <strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">West Clinic PC</strong> can ping the <strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">East Admin PC</strong>.</p><h2 dir="ltr" class="mt-3 -mb-1 text-[1.125rem] font-bold break-words" data-sourcepos="6:1-6:12;256-267" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 12px 0px -4px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-size: 1.125rem; font-weight: 600; overflow-wrap: break-word; --tw-font-weight: 600; min-width: 0px; contain-intrinsic-block-size: auto 1.5rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Topology</h2><div role="group" aria-label="Code" tabindex="0" data-sourcepos="8:1-14:4;269-606" class="relative group/copy bg-bg-000/50 border-0.5 border-border-400 rounded-[var(--msg-block-radius,0.5rem)] focus:outline-none focus-visible:ring-2 focus-visible:ring-accent-100" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; position: relative; border-radius: 8px; background-color: oklab(0.243143 -0.000520527 0.00179528 / 0.5); min-width: 0px; contain-intrinsic-block-size: auto 16rem; content-visibility: auto; overflow-clip-margin: 32px; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="sticky opacity-0 group-hover/copy:opacity-100 group-focus-within/copy:opacity-100 pointer-coarse:opacity-100 [@media(hover:none)]:opacity-100 top-2 py-2 h-12 w-0 float-right" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; padding-block: 8px; position: sticky; top: 8px; float: right; height: 48px; width: 0px; opacity: 0;"><div class="absolute right-0 h-8 px-2 items-center inline-flex z-10" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; align-items: center; padding-inline: 8px; position: absolute; right: 0px; z-index: 10; display: inline-flex; height: 32px;"><span role="status" class="sr-only" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: -1px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; clip-path: inset(50%); white-space: nowrap; width: 1px; height: 1px; position: absolute; overflow: hidden;"></span></div></div><div class="overflow-x-auto" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-x: auto;"><pre class="code-block__code !my-0 !rounded-[var(--msg-block-radius,0.5rem)] !text-sm !leading-relaxed p-3.5" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 14px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 14px !important; font-variant-ligatures: none; margin-block: 0px !important; border-radius: 8px !important; line-height: 1.625 !important; --tw-leading: 1.625 !important; color: rgb(234, 236, 240); background: transparent;"><code style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 1em; font-variant-ligatures: none; color: rgb(234, 236, 240); background: transparent; white-space: pre-wrap;">     West-MLS ──────── Central-MLS ──────── East-MLS      (Backbone VLAN 50)
+# Lab 4-1: Small Enterprise Class Lab (NET-330)
+
+## Goal
+Build three hospital networks (West, Central, East) in Packet Tracer using 3560 multilayer switches (MLS) and 2960 edge switches. Deliverable: the **West Clinic PC** can ping the **East Admin PC**.
+
+## Topology
+
+```
+     West-MLS ──────── Central-MLS ──────── East-MLS      (Backbone VLAN 50)
      /      \           /       \           /      \
  North-W   South-W  North-C   South-C   North-E   South-E  (2960 edge switches)
     |         |        |         |         |         |
- W-Clinic  W-Admin  C-Clinic  C-Admin  E-Clinic  E-Admin   (PCs)</code></pre></div></div><h2 dir="ltr" class="mt-3 -mb-1 text-[1.125rem] font-bold break-words" data-sourcepos="16:1-16:20;608-627" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 12px 0px -4px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-size: 1.125rem; font-weight: 600; overflow-wrap: break-word; --tw-font-weight: 600; min-width: 0px; contain-intrinsic-block-size: auto 1.5rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">VLAN Assignments</h2><div dir="ltr" class="md-table-scroll overflow-x-auto w-full mb-6 print:overflow-x-visible" data-sourcepos="18:1-26:69;629-1099" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px 0px 24px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; width: 504.333px; overflow-x: auto; min-width: 0px; contain-intrinsic-block-size: auto 16rem; content-visibility: auto; overflow-clip-margin: 32px; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
-VLAN Name | VLAN # | Network | Default Gateway
--- | -- | -- | --
-West Clinic | 100 | 192.168.10.0/24 | 192.168.10.1
-West Admin | 110 | 192.168.11.0/24 | 192.168.11.1
-Central Clinic | 200 | 192.168.20.0/24 | 192.168.20.1
-Central Admin | 210 | 192.168.21.0/24 | 192.168.21.1
-East Clinic | 300 | 192.168.30.0/24 | 192.168.30.1
-East Admin | 310 | 192.168.31.0/24 | 192.168.31.1
-Backbone | 50 | 192.168.50.0/24 | West .1 / Central .2 / East .3
+ W-Clinic  W-Admin  C-Clinic  C-Admin  E-Clinic  E-Admin   (PCs)
+```
 
-</div><h2 dir="ltr" class="mt-3 -mb-1 text-[1.125rem] font-bold break-words" data-sourcepos="240:1-240:25;6288-6312" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 12px 0px -4px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-size: 1.125rem; font-weight: 600; overflow-wrap: break-word; --tw-font-weight: 600; min-width: 0px; contain-intrinsic-block-size: auto 1.5rem; content-visibility: auto; overflow-clip-margin: 32px; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">Troubleshooting Notes</h2><ul dir="ltr" class="[li_&amp;]:mb-0 [li_&amp;]:mt-1 [li_&amp;]:gap-1 [&amp;:not(:last-child)_ul]:pb-1 [&amp;:not(:last-child)_ol]:pb-1 list-disc flex flex-col gap-1 pl-8 mb-3 print:block print:space-y-1" data-sourcepos="242:1-251:107;6314-7624" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 32px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; list-style: disc; display: flex; flex-direction: column; gap: 4px; min-width: 0px; contain-intrinsic-block-size: auto 10rem; content-visibility: auto; overflow-clip-margin: 32px; contain: layout paint; color: rgb(240, 239, 236); font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 14px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(32, 32, 31); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="242:1-242:91;6314-6404" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">VLAN names can't have spaces.</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">name West Clinic</code> failed; used <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">West-Clinic</code> instead.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="243:1-243:140;6405-6544" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Can't assign a network address to an interface.</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">192.168.10.0</code> gave "Bad mask"; the gateway needs a host address like <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">192.168.10.1</code>.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="244:1-244:117;6545-6661" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Slash notation isn't accepted.</strong> <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">ip address 192.168.10.0/24</code> failed; the full mask <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">255.255.255.0</code> is required.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="245:1-245:123;6662-6784" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;"><code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">no shutdown</code> doesn't work in VLAN config mode.</strong> VLANs are active once created; <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">no shutdown</code> is only for interfaces.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="246:1-246:210;6785-6994" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Exporting a config copies MAC addresses.</strong> Loading one MLS's exported config onto another copied its SVI MAC addresses and IPs, which would cause conflicts. Rebuilt the second switch from commands instead.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="247:1-247:162;6995-7156" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Duplicate gateways across MLSs.</strong> All three MLSs originally had SVIs for every VLAN. Fixed so each MLS is only the <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">.1</code> gateway for its own hospital's VLANs.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="248:1-248:208;7157-7364" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">No path between hospitals.</strong> The lab doesn't define a link between the MLSs, so the West → East ping had no route. Used the Backbone VLAN 50 (192.168.50.0/24) to connect the MLSs and added static routes.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="249:1-249:73;7365-7437" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Ports showing "Down."</strong> Normal until a device is cabled to the port.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="250:1-250:80;7438-7517" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Vlan1 shut down on edge switches.</strong> Normal; edge switches don't need an IP.</li><li class="font-claude-response-body whitespace-normal break-words pl-2" data-sourcepos="251:1-251:107;7518-7624" style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px 0px 0px 8px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; overflow-wrap: break-word; font-family: anthropic-serif, &quot;Anthropic Serif Fallback Georgia&quot;, &quot;Anthropic Serif Fallback Times&quot;, &quot;Anthropic Serif Fallback DejaVu&quot;, &quot;Anthropic Serif Fallback Noto&quot;, Georgia, &quot;Arial Hebrew&quot;, &quot;Noto Sans Hebrew&quot;, &quot;Times New Roman&quot;, Times, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang TC&quot;, &quot;Microsoft JhengHei&quot;, &quot;Noto Sans CJK TC&quot;, &quot;Hiragino Sans&quot;, &quot;Yu Gothic&quot;, Meiryo, &quot;Noto Sans CJK JP&quot;, &quot;Apple SD Gothic Neo&quot;, &quot;Malgun Gothic&quot;, &quot;Noto Sans CJK KR&quot;, serif; font-size: 1rem; font-weight: 400; line-height: 1.5; white-space: normal; --cds-font-axis-wght: &quot;wght&quot; 360,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 360;"><strong style="box-sizing: border-box; border: 0px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-weight: 600; --cds-font-axis-wght: &quot;wght&quot; 560,; font-variation-settings: &quot;GRAD&quot; 0, &quot;wght&quot; 560;">Trunk ports don't appear in <code class="bg-text-200/5 border border-0.5 border-border-300 text-danger-000 whitespace-pre-wrap rounded-[0.4rem] px-1 py-px text-[0.9rem]" style="box-sizing: border-box; border: 0.5px solid color(srgb 1 1 1 / 0.1); margin: 0px; padding: 0px; outline-color: rgb(85, 152, 231); scrollbar-width: thin; app-region: initial; font-family: anthropic-mono, ui-monospace, monospace, &quot;SF Mono&quot;, ui-monospace, Menlo, Consolas, monospace; font-feature-settings: &quot;calt&quot; 0, &quot;liga&quot; 0; font-variation-settings: normal; font-size: 0.9rem; font-variant-ligatures: none; padding-inline: 4px; border-radius: 0.4rem; background-color: oklab(0.811751 -0.00325388 0.0148452 / 0.05); padding-block: 1px; white-space: pre-wrap; color: rgb(236, 126, 126);">show vlan brief</code>.</strong> Expected, since that command only lists access ports.</li></ul>
+## VLAN Assignments
+
+| VLAN Name | VLAN # | Network | Default Gateway |
+|---|---|---|---|
+| West Clinic | 100 | 192.168.10.0/24 | 192.168.10.1 |
+| West Admin | 110 | 192.168.11.0/24 | 192.168.11.1 |
+| Central Clinic | 200 | 192.168.20.0/24 | 192.168.20.1 |
+| Central Admin | 210 | 192.168.21.0/24 | 192.168.21.1 |
+| East Clinic | 300 | 192.168.30.0/24 | 192.168.30.1 |
+| East Admin | 310 | 192.168.31.0/24 | 192.168.31.1 |
+| Backbone | 50 | 192.168.50.0/24 | West .1 / Central .2 / East .3 |
+
+## Cabling
+
+| From | To | Cable |
+|---|---|---|
+| North-X-Wing-SW Fa0/24 | X-MLS Fa0/1 | Crossover |
+| South-X-Wing-SW Fa0/24 | X-MLS Fa0/2 | Crossover |
+| X-Clinic PC | North-X-Wing-SW Fa0/1 | Straight-through |
+| X-Admin PC | South-X-Wing-SW Fa0/2 | Straight-through |
+| West-MLS Gig0/1 | Central-MLS Gig0/1 | Crossover |
+| Central-MLS Gig0/2 | East-MLS Gig0/1 | Crossover |
+
+X = West, Central, or East.
+
+---
+
+## Step 1: Configure the MLSs (3560)
+
+### VLANs (same on all three MLSs)
+
+```
+vlan 50
+ name Backbone-future
+vlan 100
+ name West-Clinic
+vlan 110
+ name West-Admin
+vlan 200
+ name Central-Clinic
+vlan 210
+ name Central-Admin
+vlan 300
+ name East-Clinic
+vlan 310
+ name East-Admin
+exit
+```
+
+### West-MLS
+
+```
+enable
+configure terminal
+hostname West-MLS
+ip routing
+! (paste VLAN block here)
+interface vlan 50
+ ip address 192.168.50.1 255.255.255.0
+interface vlan 100
+ ip address 192.168.10.1 255.255.255.0
+interface vlan 110
+ ip address 192.168.11.1 255.255.255.0
+interface range fa0/1 - 2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface g0/1
+ switchport mode access
+ switchport access vlan 50
+exit
+ip route 192.168.20.0 255.255.255.0 192.168.50.2
+ip route 192.168.21.0 255.255.255.0 192.168.50.2
+ip route 192.168.30.0 255.255.255.0 192.168.50.3
+ip route 192.168.31.0 255.255.255.0 192.168.50.3
+end
+copy run start
+```
+
+### Central-MLS
+
+```
+enable
+configure terminal
+hostname Central-MLS
+ip routing
+! (paste VLAN block here)
+interface vlan 50
+ ip address 192.168.50.2 255.255.255.0
+interface vlan 200
+ ip address 192.168.20.1 255.255.255.0
+interface vlan 210
+ ip address 192.168.21.1 255.255.255.0
+interface range fa0/1 - 2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface range g0/1 - 2
+ switchport mode access
+ switchport access vlan 50
+exit
+ip route 192.168.10.0 255.255.255.0 192.168.50.1
+ip route 192.168.11.0 255.255.255.0 192.168.50.1
+ip route 192.168.30.0 255.255.255.0 192.168.50.3
+ip route 192.168.31.0 255.255.255.0 192.168.50.3
+end
+copy run start
+```
+
+### East-MLS
+
+```
+enable
+configure terminal
+hostname East-MLS
+ip routing
+! (paste VLAN block here)
+interface vlan 50
+ ip address 192.168.50.3 255.255.255.0
+interface vlan 300
+ ip address 192.168.30.1 255.255.255.0
+interface vlan 310
+ ip address 192.168.31.1 255.255.255.0
+interface range fa0/1 - 2
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+interface g0/1
+ switchport mode access
+ switchport access vlan 50
+exit
+ip route 192.168.10.0 255.255.255.0 192.168.50.1
+ip route 192.168.11.0 255.255.255.0 192.168.50.1
+ip route 192.168.20.0 255.255.255.0 192.168.50.2
+ip route 192.168.21.0 255.255.255.0 192.168.50.2
+end
+copy run start
+```
+
+> **Note:** On the 3560, `switchport trunk encapsulation dot1q` must come **before** `switchport mode trunk` or the switch rejects it.
+
+---
+
+## Step 2: Configure the Edge Switches (2960)
+
+Template (use for all six):
+
+```
+enable
+configure terminal
+hostname <NAME>
+vlan <CLINIC#>
+ name <CLINIC-NAME>
+vlan <ADMIN#>
+ name <ADMIN-NAME>
+exit
+interface fa0/1
+ switchport mode access
+ switchport access vlan <CLINIC#>
+interface fa0/2
+ switchport mode access
+ switchport access vlan <ADMIN#>
+interface fa0/24
+ switchport mode trunk
+end
+copy run start
+```
+
+| Hostname | Clinic VLAN | Admin VLAN |
+|---|---|---|
+| North-West-Wing-SW / South-West-Wing-SW | 100 West-Clinic | 110 West-Admin |
+| North-Central-Wing-SW / South-Central-Wing-SW | 200 Central-Clinic | 210 Central-Admin |
+| North-East-Wing-SW / South-East-Wing-SW | 300 East-Clinic | 310 East-Admin |
+
+---
+
+## Step 3: Configure the PCs
+
+Desktop → IP Configuration. Subnet mask is `255.255.255.0` for all.
+
+| PC | IP Address | Default Gateway |
+|---|---|---|
+| West-Clinic | 192.168.10.10 | 192.168.10.1 |
+| West-Admin | 192.168.11.10 | 192.168.11.1 |
+| Central-Clinic | 192.168.20.10 | 192.168.20.1 |
+| Central-Admin | 192.168.21.10 | 192.168.21.1 |
+| East-Clinic | 192.168.30.10 | 192.168.30.1 |
+| East-Admin | 192.168.31.10 | 192.168.31.1 |
+
+---
+
+## Step 4: Verify and Test
+
+Verification commands:
+
+```
+show vlan brief          ! VLANs and access ports
+show interfaces trunk    ! trunk ports and encapsulation
+show ip interface brief  ! VLAN interface IPs and status
+show ip route            ! routing table
+```
+
+Ping tests (in order):
+
+1. East-Clinic → `ping 192.168.30.1` (own gateway)
+2. East-Clinic → `ping 192.168.31.10` (routing within one hospital)
+3. **West-Clinic → `ping 192.168.31.10` (deliverable)**
+
+The first ping or two may time out while ARP resolves. Run it again.
+
+---
+
+## New Commands Learned
+
+| Command | Purpose |
+|---|---|
+| `hostname <name>` | Sets the device name |
+| `ip routing` | Enables Layer 3 routing on the MLS |
+| `vlan <#>` / `name <name>` | Creates and names a VLAN |
+| `interface vlan <#>` | Creates a VLAN interface (SVI) used as a default gateway |
+| `switchport trunk encapsulation dot1q` | Sets 802.1Q tagging on a 3560 trunk |
+| `switchport mode trunk` | Makes a port carry all VLANs |
+| `switchport mode access` / `switchport access vlan <#>` | Puts a port into one VLAN |
+| `ip route <net> <mask> <next-hop>` | Adds a static route |
+| `copy run start` | Saves the configuration |
+| `show vlan brief` | Lists VLANs and their ports |
+
+## Troubleshooting Notes
+
+- **VLAN names can't have spaces.** `name West Clinic` failed; used `West-Clinic` instead.
+- **Can't assign a network address to an interface.** `192.168.10.0` gave "Bad mask"; the gateway needs a host address like `192.168.10.1`.
+- **Slash notation isn't accepted.** `ip address 192.168.10.0/24` failed; the full mask `255.255.255.0` is required.
+- **`no shutdown` doesn't work in VLAN config mode.** VLANs are active once created; `no shutdown` is only for interfaces.
+- **Exporting a config copies MAC addresses.** Loading one MLS's exported config onto another copied its SVI MAC addresses and IPs, which would cause conflicts. Rebuilt the second switch from commands instead.
+- **Duplicate gateways across MLSs.** All three MLSs originally had SVIs for every VLAN. Fixed so each MLS is only the `.1` gateway for its own hospital's VLANs.
+- **No path between hospitals.** The lab doesn't define a link between the MLSs, so the West → East ping had no route. Used the Backbone VLAN 50 (192.168.50.0/24) to connect the MLSs and added static routes.
+- **Ports showing "Down."** Normal until a device is cabled to the port.
+- **Vlan1 shut down on edge switches.** Normal; edge switches don't need an IP.
+- **Trunk ports don't appear in `show vlan brief`.** Expected, since that command only lists access ports.
