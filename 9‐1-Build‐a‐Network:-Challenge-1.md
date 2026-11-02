@@ -1,59 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Foster 202 Co. Network: Challenge 1 Setup Guide (Cisco Packet Tracer)</h1>
-<p>This guide walks through building the <strong>internal Foster 202 Co. network</strong>: interfaces, VLANs on the multi-layer switch, and OSPF routing, until every laptop can ping every other laptop.</p>
-<blockquote>
-<p><strong>Scope:</strong> Only the Foster 202 Co. devices are configured here. The ISP links (like <code>192.168.2.0/30</code> toward BURLINGTON-BTV) and remote sites are <strong>Challenge 2</strong> and are left alone.</p>
-</blockquote>
-<hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#1-goal">Goal</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#2-topology-and-addressing">Topology and Addressing</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#3-key-terms-in-plain-english">Key Terms in Plain English</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#4-cisco-cli-modes-reading-the-prompt">Cisco CLI Modes (Reading the Prompt)</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#5-step-1-configure-montreal">Step 1: Configure Montreal</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#6-step-2-configure-the-btv-router">Step 2: Configure the BTV Router</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#7-step-3-configure-the-btv-multi-layer-switch">Step 3: Configure the BTV Multi-Layer Switch</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#8-step-4-configure-the-laptops">Step 4: Configure the Laptops</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#9-step-5-test-adjacent-links">Step 5: Test Adjacent Links</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#10-step-6-configure-ospf-routing">Step 6: Configure OSPF Routing</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#11-step-7-final-verification">Step 7: Final Verification</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#12-common-mistakes-and-how-to-fix-them">Common Mistakes (and How to Fix Them)</a></li>
-<li><a href="https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#13-useful-commands-cheat-sheet">Useful Commands Cheat Sheet</a></li>
-</ol>
-<hr>
-<h2>1. Goal</h2>
-<p>When finished:</p>
-<ul>
-<li>All interfaces have the correct IP addresses and are <strong>up/up</strong></li>
-<li>The BTV multi-layer switch has VLANs for <strong>Users</strong> and <strong>Data Center</strong></li>
-<li><strong>OSPF</strong> builds every routing table automatically (no static routes)</li>
-<li>These devices can all ping each other:
-<ul>
-<li>BTV <strong>User-Laptop</strong></li>
-<li>BTV <strong>DataCenter-Station</strong></li>
-<li><strong>MTL</strong> (Montreal) laptops</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h2>2. Topology and Addressing</h2>
-<h3>Devices</h3>
-
-Device | Model | Role
--- | -- | --
-BTV-Router | Router | Connects BTV to Montreal; gateway for the BTV Core network
-BTV-Dist-Multi (3550-BTV-Dist-Multi-LayerSwitch) | 3560-24PS | Multi-layer switch; routes between the User and DC VLANs
-MTL-Router | Router | Montreal router
-MTL Switch | Layer 2 switch | No configuration needed
-User-Laptop | Laptop-PT | BTV user
-DataCenter-Station | Laptop-PT | BTV data center
-MTL laptop(s) | Laptop-PT | Montreal users
-
-</body></html><!--EndFragment-->
-</body>
-</html># Foster 202 Co. Network: Challenge 1 Setup Guide (Cisco Packet Tracer)
+# Foster 202 Co. Network: Challenge 1 Setup Guide (Cisco Packet Tracer)
 
 This guide walks through building the **internal Foster 202 Co. network**: interfaces, VLANs on the multi-layer switch, and OSPF routing, until every laptop can ping every other laptop.
 
@@ -63,19 +8,19 @@ This guide walks through building the **internal Foster 202 Co. network**: inter
 
 ## Table of Contents
 
-1. [[Goal](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#1-goal)](#1-goal)
-2. [[Topology and Addressing](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#2-topology-and-addressing)](#2-topology-and-addressing)
-3. [[Key Terms in Plain English](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#3-key-terms-in-plain-english)](#3-key-terms-in-plain-english)
-4. [[Cisco CLI Modes (Reading the Prompt)](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#4-cisco-cli-modes-reading-the-prompt)](#4-cisco-cli-modes-reading-the-prompt)
-5. [[Step 1: Configure Montreal](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#5-step-1-configure-montreal)](#5-step-1-configure-montreal)
-6. [[Step 2: Configure the BTV Router](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#6-step-2-configure-the-btv-router)](#6-step-2-configure-the-btv-router)
-7. [[Step 3: Configure the BTV Multi-Layer Switch](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#7-step-3-configure-the-btv-multi-layer-switch)](#7-step-3-configure-the-btv-multi-layer-switch)
-8. [[Step 4: Configure the Laptops](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#8-step-4-configure-the-laptops)](#8-step-4-configure-the-laptops)
-9. [[Step 5: Test Adjacent Links](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#9-step-5-test-adjacent-links)](#9-step-5-test-adjacent-links)
-10. [[Step 6: Configure OSPF Routing](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#10-step-6-configure-ospf-routing)](#10-step-6-configure-ospf-routing)
-11. [[Step 7: Final Verification](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#11-step-7-final-verification)](#11-step-7-final-verification)
-12. [[Common Mistakes (and How to Fix Them)](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#12-common-mistakes-and-how-to-fix-them)](#12-common-mistakes-and-how-to-fix-them)
-13. [[Useful Commands Cheat Sheet](https://claude.ai/chat/b4d3139b-4683-4a07-928d-8fc4f831c1f1#13-useful-commands-cheat-sheet)](#13-useful-commands-cheat-sheet)
+1. [Goal](#1-goal)
+2. [Topology and Addressing](#2-topology-and-addressing)
+3. [Key Terms in Plain English](#3-key-terms-in-plain-english)
+4. [Cisco CLI Modes (Reading the Prompt)](#4-cisco-cli-modes-reading-the-prompt)
+5. [Step 1: Configure Montreal](#5-step-1-configure-montreal)
+6. [Step 2: Configure the BTV Router](#6-step-2-configure-the-btv-router)
+7. [Step 3: Configure the BTV Multi-Layer Switch](#7-step-3-configure-the-btv-multi-layer-switch)
+8. [Step 4: Configure the Laptops](#8-step-4-configure-the-laptops)
+9. [Step 5: Test Adjacent Links](#9-step-5-test-adjacent-links)
+10. [Step 6: Configure OSPF Routing](#10-step-6-configure-ospf-routing)
+11. [Step 7: Final Verification](#11-step-7-final-verification)
+12. [Common Mistakes (and How to Fix Them)](#12-common-mistakes-and-how-to-fix-them)
+13. [Useful Commands Cheat Sheet](#13-useful-commands-cheat-sheet)
 
 ---
 
