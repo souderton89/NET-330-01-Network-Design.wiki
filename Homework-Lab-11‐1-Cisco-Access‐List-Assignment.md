@@ -1,152 +1,23 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Cisco ACL Lab Guide (Packet Tracer: EXT-ACL.pka)</h1>
-<p>A beginner-friendly walkthrough of configuring <strong>standard</strong> and <strong>extended named Access Control Lists (ACLs)</strong> in Cisco Packet Tracer. It explains what each command does and why, so you can repeat the lab from scratch.</p>
-<hr>
-<h2>Table of Contents</h2>
-<ol>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#1-what-is-an-acl-plain-english">What Is an ACL? (Plain English)</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#2-key-concepts-you-need">Key Concepts You Need</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#3-the-network-in-this-lab">The Network in This Lab</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#4-router-cli-basics">Router CLI Basics</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#5-task-1-check-connectivity">Task 1: Check Connectivity</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#6-task-2-standard-acl-on-r3-stnd-1">Task 2: Standard ACL on R3 (STND-1)</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#7-task-3-extended-acl-on-r2-extend-1">Task 3: Extended ACL on R2 (EXTEND-1)</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#8-task-4-optional-vty-acl-on-r1-stnd-2">Task 4 (Optional): VTY ACL on R1 (STND-2)</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#9-task-5-bonus-server-acl-on-r1-server-acl">Task 5: Bonus Server ACL on R1 (SERVER-ACL)</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#10-save-your-work">Save Your Work</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#11-check-results-and-submission">Check Results and Submission</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#12-mistakes-i-made-and-how-to-fix-them">Mistakes I Made and How to Fix Them</a></li>
-<li><a href="https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#13-command-cheat-sheet">Command Cheat Sheet</a></li>
-</ol>
-<hr>
-<h2>1. What Is an ACL? (Plain English)</h2>
-<p>Think of an ACL as a <strong>bouncer with a checklist</strong> standing at a door (a router interface).</p>
-<ul>
-<li>Every packet that walks through the door gets checked against the list, <strong>top to bottom</strong>.</li>
-<li>When the bouncer finds the <strong>first line that matches</strong>, he follows it (let in or kick out) and <strong>stops reading</strong>.</li>
-<li>If no line matches, the packet is <strong>kicked out</strong>. This is called the <strong>implicit deny</strong>: an invisible <code>deny any</code> at the bottom of every ACL.</li>
-</ul>
-<p>Because of that invisible deny, almost every ACL that blocks something specific must end with a <strong>permit everything else</strong> line. Otherwise you block <em>all</em> traffic.</p>
-<hr>
-<h2>2. Key Concepts You Need</h2>
-<h3>Standard vs. Extended ACLs</h3>
-
-  | Standard ACL | Extended ACL
--- | -- | --
-Looks at | Source IP only ("who is sending?") | Source and destination IP, protocol, port ("who, to where, what kind?")
-Where to place it | Close to the destination (since it can't tell where traffic is going, placing it early would block too much) | Close to the source (it's precise, so stop bad traffic early)
-Example use | "Block network X from reaching this LAN" | "Block network X from reaching only host Y on web port 80"
-
-
-<hr>
-<h2>10. Save Your Work</h2>
-<p>On <strong>every</strong> router you changed (R1, R2, R3):</p>
-<pre><code>copy running-config startup-config
-</code></pre>
-<p>Press <strong>Enter</strong> to accept the filename. Without this, a router reload loses your config.</p>
-<hr>
-<h2>11. Check Results and Submission</h2>
-<ol>
-<li>In Packet Tracer, click <strong>Check Results</strong> → <strong>Assessment Items</strong> tab.</li>
-<li>Everything should have green checks (the VTY items may be red if you skipped Task 4; that's allowed).</li>
-<li>Screenshot it <strong>with your name visible</strong> (e.g., open a Command Prompt or text editor showing your name beside it).</li>
-<li>On R1, run <code>show access-lists</code> (or <code>show running-config</code>) and screenshot the <strong>SERVER-ACL</strong> section.</li>
-</ol>
-<hr>
-<h2>12. Mistakes I Made and How to Fix Them</h2>
-<h3>Wrong router</h3>
-<p>I typed STND-1 on R2 and STND-2 ended up on the ISP router. <strong>Always check the prompt name</strong> (<code>R1#</code>, <code>R2#</code>, <code>R3#</code>, <code>ISP#</code>) before pasting.</p>
-<p>Fix: delete it on the wrong router, then redo it on the right one.</p>
-<pre><code>configure terminal
-no ip access-list standard STND-1
-end
-</code></pre>
-<p>If it was already applied, remove that first:</p>
-<pre><code>interface serial 0/0/0
- no ip access-group STND-1 in
-</code></pre>
-<p>For VTY:</p>
-<pre><code>line vty 0 4
- no access-class STND-2 in
-</code></pre>
-<h3><code>% Invalid input detected</code> on a <code>show</code> command</h3>
-<p>You're either in config mode (type <code>end</code> or use <code>do show ...</code>) or at the <code>&gt;</code> prompt (type <code>enable</code>).</p>
-<h3>Finding which router owns a network</h3>
-<pre><code>show ip interface brief
-</code></pre>
-<p>Look for the interface whose IP is in the network you care about (e.g., 192.168.20.1 means the server LAN is on that router).</p>
-<h3>Grader says an ACL is "Incorrect" even though it works</h3>
-<p>The grader compares your ACL to its answer key line by line. Extra lines (like an explicit <code>deny any</code>) or a different name/case will fail it. Match the expected entries exactly.</p>
-<hr>
-<h2>13. Command Cheat Sheet</h2>
-<pre><code>! Getting in
-enable                                  ! go to privileged mode (password: cisco)
-configure terminal                      ! go to config mode
-end                                     ! back to R#
-
-! Standard named ACL (source only)
-ip access-list standard NAME
- deny &lt;network&gt; &lt;wildcard&gt;
- permit any
-
-! Extended named ACL (source + destination + protocol/port)
-ip access-list extended NAME
- deny ip &lt;src&gt; &lt;src-wildcard&gt; &lt;dst&gt; &lt;dst-wildcard&gt;
- permit tcp any host &lt;ip&gt; eq &lt;port&gt;
- permit ip any any
-
-! Apply to an interface
-interface &lt;name&gt;
- ip access-group NAME in|out
-
-! Apply to VTY (remote login) lines
-line vty 0 4
- access-class NAME in
-
-! Verify
-show access-lists
-show ip interface &lt;name&gt;
-show ip interface brief
-show running-config
-
-! Undo
-no ip access-list standard|extended NAME
-no ip access-group NAME in|out
-
-! Save
-copy running-config startup-config
-</code></pre>
-<h3>Quick rules to remember</h3>
-<ul>
-<li><strong>First match wins.</strong> Order your lines from most specific to least specific.</li>
-<li><strong>Invisible <code>deny any</code> at the end.</strong> Add a permit line if you only want to block some traffic.</li>
-<li><strong>Standard → near destination. Extended → near source.</strong></li>
-<li><strong>One ACL per interface per direction.</strong></li>
-<li><strong>Wildcard = 255.255.255.255 − subnet mask.</strong></li>
-<li><strong>Check the prompt before you type.</strong></li>
-</ul></body></html><!--EndFragment-->
-</body>
-</html># Cisco ACL Lab Guide (Packet Tracer: EXT-ACL.pka)
+# Cisco ACL Lab Guide (Packet Tracer: EXT-ACL.pka)
 
 A beginner-friendly walkthrough of configuring **standard** and **extended named Access Control Lists (ACLs)** in Cisco Packet Tracer. It explains what each command does and why, so you can repeat the lab from scratch.
 
 ---
 
 ## Table of Contents
-1. [[What Is an ACL? (Plain English)](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#1-what-is-an-acl-plain-english)](#1-what-is-an-acl-plain-english)
-2. [[Key Concepts You Need](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#2-key-concepts-you-need)](#2-key-concepts-you-need)
-3. [[The Network in This Lab](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#3-the-network-in-this-lab)](#3-the-network-in-this-lab)
-4. [[Router CLI Basics](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#4-router-cli-basics)](#4-router-cli-basics)
-5. [[Task 1: Check Connectivity](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#5-task-1-check-connectivity)](#5-task-1-check-connectivity)
-6. [[Task 2: Standard ACL on R3 (STND-1)](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#6-task-2-standard-acl-on-r3-stnd-1)](#6-task-2-standard-acl-on-r3-stnd-1)
-7. [[Task 3: Extended ACL on R2 (EXTEND-1)](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#7-task-3-extended-acl-on-r2-extend-1)](#7-task-3-extended-acl-on-r2-extend-1)
-8. [[Task 4 (Optional): VTY ACL on R1 (STND-2)](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#8-task-4-optional-vty-acl-on-r1-stnd-2)](#8-task-4-optional-vty-acl-on-r1-stnd-2)
-9. [[Task 5: Bonus Server ACL on R1 (SERVER-ACL)](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#9-task-5-bonus-server-acl-on-r1-server-acl)](#9-task-5-bonus-server-acl-on-r1-server-acl)
-10. [[Save Your Work](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#10-save-your-work)](#10-save-your-work)
-11. [[Check Results and Submission](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#11-check-results-and-submission)](#11-check-results-and-submission)
-12. [[Mistakes I Made and How to Fix Them](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#12-mistakes-i-made-and-how-to-fix-them)](#12-mistakes-i-made-and-how-to-fix-them)
-13. [[Command Cheat Sheet](https://claude.ai/chat/d855c3ae-28b3-47d1-90ad-36b8a36bcd7f#13-command-cheat-sheet)](#13-command-cheat-sheet)
+1. [What Is an ACL? (Plain English)](#1-what-is-an-acl-plain-english)
+2. [Key Concepts You Need](#2-key-concepts-you-need)
+3. [The Network in This Lab](#3-the-network-in-this-lab)
+4. [Router CLI Basics](#4-router-cli-basics)
+5. [Task 1: Check Connectivity](#5-task-1-check-connectivity)
+6. [Task 2: Standard ACL on R3 (STND-1)](#6-task-2-standard-acl-on-r3-stnd-1)
+7. [Task 3: Extended ACL on R2 (EXTEND-1)](#7-task-3-extended-acl-on-r2-extend-1)
+8. [Task 4 (Optional): VTY ACL on R1 (STND-2)](#8-task-4-optional-vty-acl-on-r1-stnd-2)
+9. [Task 5: Bonus Server ACL on R1 (SERVER-ACL)](#9-task-5-bonus-server-acl-on-r1-server-acl)
+10. [Save Your Work](#10-save-your-work)
+11. [Check Results and Submission](#11-check-results-and-submission)
+12. [Mistakes I Made and How to Fix Them](#12-mistakes-i-made-and-how-to-fix-them)
+13. [Command Cheat Sheet](#13-command-cheat-sheet)
 
 ---
 
