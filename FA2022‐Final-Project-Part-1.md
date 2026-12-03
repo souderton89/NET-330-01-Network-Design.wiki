@@ -2,6 +2,11 @@
 
 Dec 2, 2026 · @h
 
+
+<img width="854" height="949" alt="image" src="https://github.com/user-attachments/assets/33ee543a-c9fc-4778-bef5-a2b0327c35b1" />
+
+
+
 ## Overview
 
 Part 1 is done when the main campus routes between every VLAN with OSPF (with authentication), and a PC in one VLAN can ping a PC in another. This wiki records the full build, every mistake I made along the way, and how to check the work, so I can repeat it without getting stuck.
